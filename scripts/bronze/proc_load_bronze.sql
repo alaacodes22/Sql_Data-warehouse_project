@@ -1,6 +1,14 @@
 /*--=======================================================
 stored procedure: load bronze layer (source-> bronze)
-
+===========================================================
+script purpose :
+  this stored procedure loads data into the 'bronze' schema from external csv files .
+  it performs the following actions :
+  -truncate the bronze tables before loading data.
+  -use 'bulk insert' cmmand to load data from csv files to bronze tables
+parameters :
+none
+this stored procedure doesn't accept any parameters or return any values.
 */
 ------------------------------------------------------------------------------------------------------------------------------------------
 -- Store procedure
